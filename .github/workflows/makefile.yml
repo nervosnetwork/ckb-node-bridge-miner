@@ -14,7 +14,7 @@ jobs:
     env:
       # Override any rust-toolchain file shipped in cloned subrepos (e.g. ckbNodeBridge),
       # so the toolchain pinned by this workflow is always used.
-      RUSTUP_TOOLCHAIN: "1.86.0"
+      RUSTUP_TOOLCHAIN: "1.88.0"
 
     steps:
       - uses: actions/checkout@v3
@@ -22,7 +22,7 @@ jobs:
       - name: Install Rust toolchain
         uses: dtolnay/rust-toolchain@stable
         with:
-          toolchain: "1.86.0"
+          toolchain: "1.88.0"
 
       - name: build-ckbNodeBridge
         run: make build-ckbNodeBridge
